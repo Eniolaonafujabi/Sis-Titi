@@ -1,0 +1,73 @@
+{
+  "profile": {
+    "honoreeName": "Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)",
+    "subtitle": "Celebration of Grace, Joy & Faithful Love",
+    "datesLabel": "Forever Cherished in Our Hearts",
+    "familySignature": "The Nzenwa & Onafujabi Families",
+    "thankYouSalutation": "Dearly Beloved Family, Friends & Well-Wishers,",
+    "thankYouMessage": "From the depths of our grateful hearts, we thank you for standing with us, traveling near and far, praying, singing, giving, and honoring the precious life and burial of our beloved Sis. Titilayo Adeetoke Nzenwa (née Onafujabi).\n\nTrue to her name, Titilayo — \"joy lasts forever\" — and Adeetoke — \"a crown worthy to be cherished\" — she touched lives with gentle grace, quiet strength, and unwavering faith in God. Your presence, comforting words, generous support, and warm embrace turned our season of sorrow into a testimony of love and fellowship.\n\nMay the Almighty God, who sees every act of kindness, bless you abundantly, replenish you in every good thing, and grant you peace that surpasses all understanding.",
+    "scriptureRef": "1 Thessalonians 5:18",
+    "scriptureText": "\"In every thing give thanks: for this is the will of God in Christ Jesus concerning you.\"",
+    "portraitDataUrl": ""
+  },
+  "blessingsCount": 43,
+  "memoryHearts": {
+    "joy": 18,
+    "faith": 24,
+    "hospitality": 15,
+    "legacy": 21
+  },
+  "candles": [
+    {
+      "id": "c-1",
+      "name": "The Nzenwa Family",
+      "message": "Forever grateful for everyone who came to honor our beloved Sis. Titi.",
+      "color": "purple",
+      "createdAt": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "id": "c-2",
+      "name": "Women's Fellowship",
+      "message": "Your gentle voice and prayers will always echo in our sanctuary.",
+      "color": "gold",
+      "createdAt": "2026-12-10T12:15:00.000Z"
+    },
+    {
+      "id": "c-3",
+      "name": "Chidi & Bola",
+      "message": "Rest peacefully in the bosom of the Lord, Aunty Titi.",
+      "color": "white",
+      "createdAt": "2026-12-10T15:30:00.000Z"
+    },
+    {
+      "id": "c-4",
+      "name": "Sis. Funke A.",
+      "message": "Thank you for a life of pure kindness and grace. Goodnight, dear sister.",
+      "color": "purple",
+      "createdAt": "2026-12-10T18:45:00.000Z"
+    }
+  ],
+  "tributes": [
+    {
+      "id": "t-1",
+      "author": "Deaconess Mary O.",
+      "relationship": "Church Family",
+      "message": "It was an honor to celebrate Sis. Titilayo's homegoing with the family. Her warmth welcomed everyone, and her faith never wavered. May the Lord comfort you all.",
+      "createdAt": "2026-12-10T11:20:00.000Z"
+    },
+    {
+      "id": "t-2",
+      "author": "Uncle Emeka & Family",
+      "relationship": "Family",
+      "message": "Thank you for hosting us with such grace during the burial. Titilayo's legacy of unity and joy lives on in every one of us.",
+      "createdAt": "2026-12-10T14:05:00.000Z"
+    },
+    {
+      "id": "t-3",
+      "author": "Tunde & Grace Adeyemi",
+      "relationship": "Friends",
+      "message": "We were deeply moved by the service and celebration of life. Sending love, prayers, and gratitude for the gift of knowing Sis. Titi.",
+      "createdAt": "2026-12-10T17:40:00.000Z"
+    }
+  ]
+}

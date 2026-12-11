@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>With Grateful Hearts — Burial Appreciation for Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)</title>
+  <meta name="description" content="A royal purple interactive thank-you keepsake and memorial tribute honoring everyone who attended and supported the burial of Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Ambient floating petals / stardust canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- ACT I: Royal Purple Envelope Reveal -->
+  <div id="envelope-stage" class="envelope-stage" role="dialog" aria-modal="true" aria-labelledby="envelope-heading">
+    <div class="envelope-backdrop-glow"></div>
+    <div class="envelope-wrapper">
+      <p class="envelope-eyebrow">In Loving Gratitude &amp; Celebration of Life</p>
+      <h1 id="envelope-heading" class="envelope-title">Sis. Titilayo Adeetoke Nzenwa <span class="nee-line">(née Onafujabi)</span></h1>
+
+      <div class="envelope-card" id="envelope-card">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter-peek">
+          <span class="peek-script">With Grateful Hearts</span>
+          <span class="peek-sub">Thank you for honoring her memory with us</span>
+        </div>
+        <div class="envelope-left"></div>
+        <div class="envelope-right"></div>
+        <div class="envelope-bottom"></div>
+        <div class="envelope-flap"></div>
+
+        <!-- Custom Gold Wax Seal Button -->
+        <button id="wax-seal-btn" class="wax-seal" type="button" aria-label="Tap the wax seal to open our thank-you tribute">
+          <svg viewBox="0 0 120 120" class="wax-seal-svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="sealGold" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#FFF3B0" />
+                <stop offset="45%" stop-color="#D4AF37" />
+                <stop offset="85%" stop-color="#9A7214" />
+                <stop offset="100%" stop-color="#6F4E08" />
+              </radialGradient>
+            </defs>
+            <path d="M60 6 C72 6 80 12 88 15 C97 18 106 25 109 36 C113 46 116 55 113 66 C111 77 107 87 99 95 C91 103 82 110 70 112 C59 115 48 112 38 108 C27 104 18 96 13 86 C8 76 6 65 8 54 C9 43 13 33 20 25 C28 17 37 11 47 8 C52 7 56 6 60 6 Z" fill="url(#sealGold)" />
+            <circle cx="60" cy="60" r="41" fill="none" stroke="#FFF4C2" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="3 3" />
+            <circle cx="60" cy="60" r="35" fill="none" stroke="#6E4E07" stroke-opacity="0.45" stroke-width="1.2" />
+            <text x="60" y="65" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="22" letter-spacing="2" fill="#4A3203">TAN</text>
+          </svg>
+          <span class="seal-pulse"></span>
+        </button>
+      </div>
+
+      <div class="envelope-controls">
+        <p class="tap-instruction">Tap the golden wax seal to unseal our note of thanks</p>
+        <label class="hymn-opt-in">
+          <input type="checkbox" id="open-with-music" checked />
+          <span>Play gentle hymn chimes upon opening</span>
+        </label>
+        <button id="skip-envelope-btn" class="ghost-link" type="button">Continue directly to tribute →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation & Hymn Pill -->
+  <header class="top-bar" id="top-bar">
+    <div class="top-bar-inner">
+      <a href="#hero" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Sis. Titilayo Nzenwa (née Onafujabi)</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Tribute sections">
+        <a href="#letter">Gratitude</a>
+        <a href="#candles">Candles</a>
+        <a href="#moments">Moments</a>
+        <a href="#guestbook">Tributes</a>
+        <a href="#keepsake">Keepsake</a>
+      </nav>
+
+      <div class="hymn-pill" id="hymn-pill">
+        <button id="hymn-toggle-btn" class="hymn-btn" type="button" aria-label="Toggle hymn ambiance">
+          <span class="hymn-icon" id="hymn-icon">▶</span>
+          <span class="hymn-label" id="hymn-status-text">Hymn</span>
+        </button>
+        <select id="hymn-select" class="hymn-select" aria-label="Select hymn melody">
+          <option value="amazing_grace">Amazing Grace</option>
+          <option value="it_is_well">It Is Well</option>
+        </select>
+        <div class="sound-bars" id="sound-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-content">
+    <!-- ACT II-A: Hero & Living Portrait Crest -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-inner">
+        <div class="portrait-medallion" id="portrait-medallion">
+          <div class="medallion-halo"></div>
+          <div class="medallion-ring">
+            <img id="portrait-image" class="portrait-image hidden" alt="Portrait of Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)" />
+            <div id="portrait-crest" class="portrait-crest" aria-hidden="true">
+              <!-- Bespoke Royal Purple & Gold Dove/Orchid Crest -->
+              <svg viewBox="0 0 240 240" class="crest-svg">
+                <defs>
+                  <radialGradient id="crestBg" cx="50%" cy="40%" r="65%">
+                    <stop offset="0%" stop-color="#6B21A8" />
+                    <stop offset="65%" stop-color="#3B0764" />
+                    <stop offset="100%" stop-color="#1E0436" />
+                  </radialGradient>
+                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFF0B8" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#9A7214" />
+                  </linearGradient>
+                </defs>
+                <circle cx="120" cy="120" r="112" fill="url(#crestBg)" stroke="url(#goldGrad)" stroke-width="3" />
+                <circle cx="120" cy="120" r="100" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 5" />
+
+                <!-- Gentle Cross & Halo Rays -->
+                <g opacity="0.25" stroke="#F3E5AB" stroke-width="1.2">
+                  <line x1="120" y1="30" x2="120" y2="95" />
+                  <line x1="88" y1="62" x2="152" y2="62" />
+                </g>
+
+                <!-- Soaring White Dove -->
+                <path d="M120 72 C108 55, 84 48, 72 60 C86 64, 96 74, 102 85 C90 83, 76 86, 68 95 C84 95, 99 95, 111 92 C117 98, 126 100, 134 96 C144 91, 154 79, 168 65 C154 67, 140 72, 131 80 C128 75, 124 72, 120 72 Z" fill="#FAF5FF" opacity="0.95" />
+                <circle cx="137" cy="79" r="1.6" fill="#3B0764" />
+
+                <!-- Lavender & Orchid Wreath -->
+                <g fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.85">
+                  <path d="M52 152 C68 182, 94 196, 120 198 C146 196, 172 182, 188 152" />
+                </g>
+                <g fill="#C084FC" opacity="0.85">
+                  <ellipse cx="64" cy="164" rx="5" ry="9" transform="rotate(-35 64 164)" />
+                  <ellipse cx="78" cy="178" rx="5" ry="9" transform="rotate(-20 78 178)" />
+                  <ellipse cx="96" cy="188" rx="5" ry="9" transform="rotate(-8 96 188)" />
+                  <ellipse cx="144" cy="188" rx="5" ry="9" transform="rotate(8 144 188)" />
+                  <ellipse cx="162" cy="178" rx="5" ry="9" transform="rotate(20 162 178)" />
+                  <ellipse cx="176" cy="164" rx="5" ry="9" transform="rotate(35 176 164)" />
+                </g>
+
+                <!-- Monogram -->
+                <text x="120" y="146" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="38" font-weight="700" letter-spacing="5" fill="url(#goldGrad)">T · A · N</text>
+                <text x="120" y="168" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" letter-spacing="3.5" fill="#E9D5FF">IN LOVING MEMORY</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <p class="hero-script">With Deepest Gratitude</p>
+        <h2 class="hero-name" id="hero-name">Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)</h2>
+        <p class="hero-subtitle" id="hero-subtitle">Celebration of Grace, Joy &amp; Faithful Love</p>
+        <div class="hero-dates-pill" id="hero-dates">Forever Cherished in Our Hearts</div>
+
+        <!-- Name Meanings Ribbon -->
+        <div class="meaning-chips" aria-label="Meaning of her names">
+          <div class="meaning-chip">
+            <span class="chip-name">Titilayo</span>
+            <span class="chip-meaning">“Joy Lasts Forever”</span>
+          </div>
+          <div class="meaning-divider" aria-hidden="true">✦</div>
+          <div class="meaning-chip">
+            <span class="chip-name">Adeetoke</span>
+            <span class="chip-meaning">“A Crown Worthy to Be Cherished”</span>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a href="#letter" class="btn btn-gold">Read Thank-You Letter</a>
+          <a href="#candles" class="btn btn-purple-outline">Light a Candle</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT II-B: Heartfelt Thank-You Letter -->
+    <section id="letter" class="section letter-section">
+      <div class="container">
+        <div class="parchment-card">
+          <div class="corner-ornament tl" aria-hidden="true">❦</div>
+          <div class="corner-ornament tr" aria-hidden="true">❦</div>
+          <div class="corner-ornament bl" aria-hidden="true">❦</div>
+          <div class="corner-ornament br" aria-hidden="true">❦</div>
+
+          <div class="letter-header">
+            <span class="section-kicker">A Note of Appreciation</span>
+            <h3 class="section-heading">Thank You for Standing With Us</h3>
+          </div>
+
+          <div class="letter-body">
+            <p class="letter-salutation" id="letter-salutation">Dearly Beloved Family, Friends &amp; Well-Wishers,</p>
+            <div id="letter-paragraphs" class="letter-paragraphs"></div>
+            <p class="letter-signature" id="letter-signature">
+              With love and eternal gratitude,<br />
+              <strong id="family-signature-text">The Nzenwa &amp; Onafujabi Families</strong>
+            </p>
+          </div>
+
+          <!-- Interactive Scripture Switcher -->
+          <div class="scripture-box">
+            <div class="scripture-quote">
+              <p id="scripture-text">“In every thing give thanks: for this is the will of God in Christ Jesus concerning you.”</p>
+              <cite id="scripture-ref">— 1 Thessalonians 5:18</cite>
+            </div>
+            <div class="scripture-tabs" role="tablist" aria-label="Comforting scriptures">
+              <button class="scripture-tab active" type="button" data-verse="0">1 Thess 5:18</button>
+              <button class="scripture-tab" type="button" data-verse="1">2 Tim 4:7</button>
+              <button class="scripture-tab" type="button" data-verse="2">Psalm 116:15</button>
+            </div>
+          </div>
+
+          <!-- Interactive Blessing / Amen Counter -->
+          <div class="blessing-bar">
+            <button id="send-blessing-btn" class="btn btn-amen" type="button">
+              <span class="amen-icon" aria-hidden="true">🙏</span>
+              <span>Say Amen &amp; Send Love</span>
+            </button>
+            <div class="blessing-counter">
+              <strong id="blessings-count">42</strong>
+              <span>hearts have shared prayers &amp; Amens</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT III: Interactive Virtual Candle Sanctuary -->
+    <section id="candles" class="section sanctuary-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker light">Candlelight Sanctuary</span>
+          <h3 class="section-heading light">Light a Candle of Remembrance</h3>
+          <p class="section-desc light">
+            Click any glowing candle below to read a guest’s prayer, or light your own purple, gold, or ivory candle in honor of Sis. Titilayo Adeetoke Nzenwa (née Onafujabi).
+          </p>
+        </div>
+
+        <div class="sanctuary-layout">
+          <!-- Candle Lighting Studio Form -->
+          <form id="candle-form" class="glass-panel candle-form">
+            <h4 class="panel-title">Light Your Candle</h4>
+            <div class="candle-stats">
+              <span class="candle-count-badge"><strong id="candle-total-count">4</strong> Candles Shining</span>
+            </div>
+
+            <div class="field">
+              <label for="candle-name">Your Name</label>
+              <input id="candle-name" type="text" maxlength="80" placeholder="e.g., Bro. Samuel & Family" required />
+            </div>
+
+            <div class="field">
+              <label for="candle-message">Short Prayer or Tribute</label>
+              <textarea id="candle-message" rows="3" maxlength="240" placeholder="e.g., Rest in perfect peace, Sis. Titi. Thank you for a life of grace." required></textarea>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Choose Candle Shade</span>
+              <div class="candle-color-picker" role="radiogroup" aria-label="Candle shade">
+                <label class="color-option">
+                  <input type="radio" name="candleColor" value="purple" checked />
+                  <span class="swatch swatch-purple"></span>
+                  <span>Royal Purple</span>
+                </label>
+                <label class="color-option">
+                  <input type="radio" name="candleColor" value="gold" />
+                  <span class="swatch swatch-gold"></span>
+                  <span>Gold</span>
+                </label>
+                <label class="color-option">
+                  <input type="radio" name="candleColor" value="white" />
+                  <span class="swatch swatch-white"></span>
+                  <span>Ivory</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-gold full-width">Light Candle Now ✨</button>
+          </form>
+
+          <!-- Illuminated Sanctuary Altar -->
+          <div class="sanctuary-altar">
+            <div id="candle-spotlight" class="candle-spotlight" aria-live="polite">
+              <span class="spotlight-tag">Selected Candle</span>
+              <p class="spotlight-msg" id="spotlight-msg">Click any candle to view its dedication.</p>
+              <span class="spotlight-author" id="spotlight-author"></span>
+            </div>
+            <div id="candles-grid" class="candles-grid" aria-label="Lit memorial candles"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT IV-A: Interactive 3D Memory Cards -->
+    <section id="moments" class="section moments-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker">Moments of Grace</span>
+          <h3 class="section-heading">Celebrating Who She Was</h3>
+          <p class="section-desc">Tap or click any card to flip and reflect on the virtues that made Sis. Titilayo Adeetoke Nzenwa (née Onafujabi) unforgettable.</p>
+        </div>
+
+        <div class="memory-cards-grid" id="memory-cards-grid">
+          <article class="flip-card" data-key="joy" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-emblem">✦</span>
+                <h4>Her Joyful Spirit</h4>
+                <p class="card-sub">Titilayo — “Joy Lasts Forever”</p>
+                <span class="flip-hint">Tap to reflect ↻</span>
+              </div>
+              <div class="flip-card-back">
+                <p>Even in quiet seasons, Sis. Titi carried a radiant smile and gentle humor that lifted burdens and made every gathering brighter.</p>
+                <button class="cherish-btn" type="button" data-heart="joy">
+                  <span>💜 Cherish</span>
+                  <strong class="heart-count" data-heart-count="joy">18</strong>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" data-key="faith" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-emblem">✝</span>
+                <h4>Steadfast Faith</h4>
+                <p class="card-sub">Rooted in Prayer &amp; Praise</p>
+                <span class="flip-hint">Tap to reflect ↻</span>
+              </div>
+              <div class="flip-card-back">
+                <p>A true sister in Christ whose devotion to worship, scripture, and intercession strengthened everyone blessed to pray beside her.</p>
+                <button class="cherish-btn" type="button" data-heart="faith">
+                  <span>💜 Cherish</span>
+                  <strong class="heart-count" data-heart-count="faith">24</strong>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" data-key="hospitality" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-emblem">🕊</span>
+                <h4>Loving Hospitality</h4>
+                <p class="card-sub">Open Door, Open Heart</p>
+                <span class="flip-hint">Tap to reflect ↻</span>
+              </div>
+              <div class="flip-card-back">
+                <p>Nobody left her presence feeling unseen. Whether through a warm meal, a thoughtful call, or gentle counsel, she gave from a full heart.</p>
+                <button class="cherish-btn" type="button" data-heart="hospitality">
+                  <span>💜 Cherish</span>
+                  <strong class="heart-count" data-heart-count="hospitality">15</strong>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card" data-key="legacy" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="card-emblem">👑</span>
+                <h4>A Cherished Crown</h4>
+                <p class="card-sub">Adeetoke — Dignified Grace</p>
+                <span class="flip-hint">Tap to reflect ↻</span>
+              </div>
+              <div class="flip-card-back">
+                <p>She wore humility and elegance like royal purple. Today, the love shown at her burial proves how deeply her legacy endures.</p>
+                <button class="cherish-btn" type="button" data-heart="legacy">
+                  <span>💜 Cherish</span>
+                  <strong class="heart-count" data-heart-count="legacy">21</strong>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT IV-B: Guestbook & Reflections Wall -->
+    <section id="guestbook" class="section guestbook-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker">Guestbook &amp; Reflections</span>
+          <h3 class="section-heading">Words From Those Who Came</h3>
+          <p class="section-desc">Share a memory from the burial service, a blessing for the family, or a word of remembrance.</p>
+        </div>
+
+        <div class="guestbook-grid">
+          <form id="tribute-form" class="tribute-form-card">
+            <h4 class="panel-title-dark">Leave a Tribute Note</h4>
+            <div class="field dark">
+              <label for="tribute-author">Your Name</label>
+              <input id="tribute-author" type="text" maxlength="80" placeholder="e.g., Elder & Mrs. Adeyemi" required />
+            </div>
+            <div class="field dark">
+              <label for="tribute-rel">How You Knew Sis. Titilayo</label>
+              <select id="tribute-rel">
+                <option value="Church Family">Church Family</option>
+                <option value="Family">Family</option>
+                <option value="Friends">Friends</option>
+                <option value="Colleagues & Neighbors">Colleagues &amp; Neighbors</option>
+              </select>
+            </div>
+            <div class="field dark">
+              <label for="tribute-message">Your Message</label>
+              <textarea id="tribute-message" rows="4" maxlength="600" placeholder="Share a memory, word of comfort, or reflection from the burial..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-royal full-width">Post Tribute to Wall</button>
+          </form>
+
+          <div class="tributes-wall-wrap">
+            <div class="filter-pills" id="tribute-filters" role="tablist" aria-label="Filter tributes">
+              <button class="filter-pill active" type="button" data-filter="All">All</button>
+              <button class="filter-pill" type="button" data-filter="Family">Family</button>
+              <button class="filter-pill" type="button" data-filter="Church Family">Church Family</button>
+              <button class="filter-pill" type="button" data-filter="Friends">Friends</button>
+              <button class="filter-pill" type="button" data-filter="Colleagues & Neighbors">Colleagues</button>
+            </div>
+            <div id="tributes-list" class="tributes-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT V: Personalized Keepsake Card Studio & Share -->
+    <section id="keepsake" class="section keepsake-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker light">Digital Keepsake Studio</span>
+          <h3 class="section-heading light">Take Home a Royal Purple Keepsake</h3>
+          <p class="section-desc light">
+            Enter your name below to generate a personalized commemorative thank-you card you can save or share with loved ones.
+          </p>
+        </div>
+
+        <div class="keepsake-studio">
+          <div class="keepsake-controls glass-panel">
+            <div class="field">
+              <label for="keepsake-guest-name">Personalize With Your Name (Optional)</label>
+              <input id="keepsake-guest-name" type="text" maxlength="50" placeholder="e.g., Beloved Guest / Sis. Grace" />
+            </div>
+
+            <div class="field">
+              <span class="field-label">Card Theme</span>
+              <div class="theme-toggle-group">
+                <button type="button" class="theme-chip active" data-card-theme="velvet">Royal Velvet Purple</button>
+                <button type="button" class="theme-chip" data-card-theme="lavender">Lavender &amp; Gold</button>
+              </div>
+            </div>
+
+            <div class="keepsake-actions">
+              <button id="download-keepsake-btn" class="btn btn-gold full-width" type="button">Download Keepsake Image (PNG)</button>
+              <div class="share-row">
+                <button id="share-whatsapp-btn" class="btn btn-purple-outline" type="button">Share on WhatsApp</button>
+                <button id="copy-link-btn" class="btn btn-purple-outline" type="button">Copy Tribute Link</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="keepsake-preview-wrap">
+            <canvas id="keepsake-canvas" width="900" height="1125" aria-label="Personalized thank-you keepsake preview"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-tribute">In Grateful Memory of <strong>Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)</strong></p>
+      <p class="footer-sub">“Blessed are the dead which die in the Lord... that they may rest from their labours; and their works do follow them.” — Revelation 14:13</p>
+      <div class="footer-actions">
+        <button id="replay-envelope-btn" class="footer-btn" type="button">Replay Envelope Reveal</button>
+        <button id="open-customize-btn" class="footer-btn" type="button">⚙ Personalize Family Details</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Family Customization Modal -->
+  <div id="customize-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="customize-title">
+    <div class="modal-backdrop" id="customize-backdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="customize-title">Personalize Memorial &amp; Thank-You Details</h3>
+        <button id="close-customize-btn" class="icon-close" type="button" aria-label="Close customization modal">✕</button>
+      </div>
+      <form id="customize-form" class="customize-form">
+        <div class="field dark">
+          <label for="cust-portrait">Upload Portrait Photo (Optional)</label>
+          <input id="cust-portrait" type="file" accept="image/png,image/jpeg,image/webp" />
+          <div class="portrait-upload-actions">
+            <button id="clear-portrait-btn" type="button" class="ghost-dark-btn">Use Default Dove Crest</button>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field dark">
+            <label for="cust-name">Honoree Name</label>
+            <input id="cust-name" type="text" maxlength="120" required />
+          </div>
+          <div class="field dark">
+            <label for="cust-dates">Dates / Memorial Line</label>
+            <input id="cust-dates" type="text" maxlength="120" placeholder="e.g., Sunset: Nov 2026 • Buried Dec 2026" />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field dark">
+            <label for="cust-subtitle">Subtitle</label>
+            <input id="cust-subtitle" type="text" maxlength="160" />
+          </div>
+          <div class="field dark">
+            <label for="cust-signature">Family Sign-Off</label>
+            <input id="cust-signature" type="text" maxlength="140" />
+          </div>
+        </div>
+        <div class="field dark">
+          <label for="cust-salutation">Letter Salutation</label>
+          <input id="cust-salutation" type="text" maxlength="160" />
+        </div>
+        <div class="field dark">
+          <label for="cust-message">Thank-You Letter Body</label>
+          <textarea id="cust-message" rows="6" maxlength="2500"></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="cancel-customize-btn" class="ghost-dark-btn">Cancel</button>
+          <button type="submit" class="btn btn-royal">Save Changes</button>
+        </div>
+      </form>
+
+      <div class="manage-entries-section">
+        <h4>Manage Guestbook Tributes &amp; Candles</h4>
+        <p class="manage-help">Remove test entries or unwanted notes from the wall and candle sanctuary.</p>
+        <div class="manage-group">
+          <h5>Tribute Notes</h5>
+          <div id="manage-tributes-list" class="manage-list"></div>
+        </div>
+        <div class="manage-group">
+          <h5>Lit Candles</h5>
+          <div id="manage-candles-list" class="manage-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/hymn.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

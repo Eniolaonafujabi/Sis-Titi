@@ -1,10 +1,15 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "thanksforcoming",
   "version": "1.0.0",
-  "description": "",
+  "description": "Interactive purple memorial & thank-you keepsake for the burial of Sis. Titilayo Adeetoke Nzenwa (née Onafujabi)",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "private": true
 }
