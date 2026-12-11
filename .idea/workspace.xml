@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="db3eaf20-9a2f-469b-b530-d7f1cdb51f7b" name="Changes" comment="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore">
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/thanksforcoming.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="db3eaf20-9a2f-469b-b530-d7f1cdb51f7b" name="Changes" comment="add IDE module configuration">
+      <change beforePath="$PROJECT_DIR$/public/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/public/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/public/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/public/styles.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,25 +111,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "npm.start.executor": "Run",
-    "settings.editor.selected.configurable": "com.intellij.mcpserver.settings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.start.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.mcpserver.settings&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
@@ -183,6 +182,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add memorial and thank-you keepsake web app&#10;&#10;- implement Node HTTP server, JSON data store, package scripts, and API tests&#10;- add frontend UI (public/index.html, public/styles.css, public/app.js) and Web Audio hymn player (public/hymn.js)&#10;- add WebStorm IDE and Git project configuration in .idea/" />
     <MESSAGE value="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore" />
-    <option name="LAST_COMMIT_MESSAGE" value="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore" />
+    <MESSAGE value="add IDE module configuration" />
+    <option name="LAST_COMMIT_MESSAGE" value="add IDE module configuration" />
   </component>
 </project>
