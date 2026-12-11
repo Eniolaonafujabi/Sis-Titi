@@ -1,4 +1,188 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="db3eaf20-9a2f-469b-b530-d7f1cdb51f7b" name="Changes" comment="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore">
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/thanksforcoming.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/home/onafujabi/WebstormProjects/thanksforcoming" value="3NJ0sipHAToLgjwutsDWmq2funk" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000266605" />
+      <entry key="MS500" value="1.0191511123400576" />
+      <entry key="S2" value="2.037535470486322" />
+      <entry key="S5" value="4.499093959397234" />
+      <entry key="S10" value="6.753095380067532" />
+      <entry key="S30" value="9.26440273300394" />
+      <entry key="S60" value="10.083645964600677" />
+      <entry key="M2" value="10.54711587994431" />
+      <entry key="M5" value="12.855696774471923" />
+      <entry key="M10" value="23.986344114231475" />
+      <entry key="M15" value="39.25584632773911" />
+      <entry key="M30" value="82.55836236359738" />
+      <entry key="H1" value="132.8720155038668" />
+      <entry key="H2" value="172.75974016991128" />
+      <entry key="H4" value="198.11329444056793" />
+      <entry key="D1" value="222.66921517346947" />
+      <entry key="W1" value="227.22939983095668" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8766057215487905" />
+      <entry key="MS500" value="0.992712014446066" />
+      <entry key="S2" value="2.024860776548572" />
+      <entry key="S5" value="4.487572920648952" />
+      <entry key="S10" value="6.744179849121904" />
+      <entry key="S30" value="9.260219448081811" />
+      <entry key="S60" value="10.081353563392096" />
+      <entry key="M2" value="10.545912564048225" />
+      <entry key="M5" value="12.855088778178834" />
+      <entry key="M10" value="23.985720417738296" />
+      <entry key="M15" value="39.255138642320134" />
+      <entry key="M30" value="82.5575982564328" />
+      <entry key="H1" value="132.87139647776" />
+      <entry key="H2" value="172.7593369404093" />
+      <entry key="H4" value="198.1130630696527" />
+      <entry key="D1" value="222.66917181070195" />
+      <entry key="W1" value="227.229393508939" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NIyoSanzwPLLZP3YkqeSvRydul" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="false" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="ensemble" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.start.executor": "Run",
+    "settings.editor.selected.configurable": "com.intellij.mcpserver.settings"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.start" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.8311.213" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="db3eaf20-9a2f-469b-b530-d7f1cdb51f7b" name="Changes" comment="" />
+      <created>1796949051537</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796949051537</updated>
+      <workItem from="1796949052548" duration="278000" />
+      <workItem from="1796949361211" duration="843000" />
+      <workItem from="1796950264757" duration="4225000" />
+    </task>
+    <task id="LOCAL-00001" summary="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore">
+      <option name="closed" value="true" />
+      <created>1796953658297</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796953658312</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add memorial and thank-you keepsake web app&#10;&#10;- implement Node HTTP server, JSON data store, package scripts, and API tests&#10;- add frontend UI (public/index.html, public/styles.css, public/app.js) and Web Audio hymn player (public/hymn.js)&#10;- add WebStorm IDE and Git project configuration in .idea/" />
+    <MESSAGE value="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="add interactive memorial keepsake app&#10;&#10;- Add frontend UI in public/ (index.html, styles.css, app.js, hymn.js)&#10;- Update index.js and add data/keepsake.json for keepsake state&#10;- Add server tests in test/server.test.js&#10;- Configure package.json scripts and metadata, and add .idea/.gitignore" />
+  </component>
 </project>
