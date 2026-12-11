@@ -313,6 +313,31 @@
     $('#blessings-count').textContent = String(state.blessingsCount || 0);
   }
 
+  function initResponsiveNav() {
+    const toggle = $('#nav-toggle');
+    const nav = $('#nav-links');
+    if (!toggle || !nav) return;
+
+    const closeNav = () => {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open navigation');
+      nav.classList.remove('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+      const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!isExpanded));
+      toggle.setAttribute('aria-label', isExpanded ? 'Open navigation' : 'Close navigation');
+      nav.classList.toggle('is-open', !isExpanded);
+    });
+
+    nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeNav));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeNav();
+    });
+    window.matchMedia('(min-width: 921px)').addEventListener('change', closeNav);
+  }
+
   function initScriptureTabs() {
     const tabs = $$('.scripture-tab');
     const textEl = $('#scripture-text');
@@ -993,6 +1018,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     initAmbientCanvas();
     initEnvelope();
+    initResponsiveNav();
     initHymnControls();
     initScriptureTabs();
     initBlessingButton();

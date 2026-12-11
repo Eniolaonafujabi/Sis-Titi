@@ -359,12 +359,22 @@ body.envelope-locked {
   gap: 1.25rem;
 }
 
+.nav-toggle {
+  display: none;
+}
+
 .nav-links a {
   color: var(--purple-200);
   text-decoration: none;
   font-size: 0.88rem;
   font-weight: 500;
   transition: color 0.2s ease;
+}
+
+.nav-links a:focus-visible,
+.nav-toggle:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 4px;
 }
 
 .nav-links a:hover {
@@ -1570,8 +1580,80 @@ body.envelope-locked {
    RESPONSIVE BREAKPOINTS
 ================================ */
 @media (max-width: 920px) {
+  .top-bar-inner {
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .brand-mark {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .brand-text {
+    white-space: normal;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    flex: 0 0 auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0;
+    color: var(--text-light);
+    background: rgba(107, 33, 168, 0.42);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 0.65rem;
+    cursor: pointer;
+  }
+
+  .nav-toggle span {
+    width: 1.15rem;
+    height: 2px;
+    background: currentColor;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .nav-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
   .nav-links {
     display: none;
+    order: 3;
+    flex: 1 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.35rem 0 0.15rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 0.65rem 0.25rem;
+  }
+
+  .hymn-pill {
+    order: 2;
+    flex: 1 0 100%;
+    justify-content: space-between;
+    min-width: 0;
   }
 
   .sanctuary-layout,
@@ -1591,7 +1673,21 @@ body.envelope-locked {
     gap: 0.5rem;
   }
 
+  .brand-mark {
+    gap: 0.4rem;
+  }
+
   .brand-text {
     font-size: 0.92rem;
+    line-height: 1.25;
+  }
+
+  .hymn-pill {
+    justify-content: flex-start;
+  }
+
+  .hymn-select {
+    min-width: 0;
+    max-width: 100%;
   }
 }
